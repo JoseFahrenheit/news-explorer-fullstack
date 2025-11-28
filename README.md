@@ -2,6 +2,6 @@
 
 ## 🚀 Live Demo
 
-**Aplicación desplegada:** https://fahren-news-explorer.chickenkiller.com/
+**Aplicación desplegada:** http://fahren-news-explorer.chickenkiller.com/
 
 ## 📁 Estructura del Proyecto
